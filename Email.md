@@ -246,6 +246,8 @@ Advanced users and server administrators.
 
 # Which Email Provider Should You Choose?
 
+Before moving your mail, check who owns each provider and what the plan you need costs. [Altworthy’s Gmail comparison](https://altworthy.com/alternatives/gmail) links to dated sources and lets you filter for open-source or self-hosted options.
+
 | Goal | Recommended |
 |---|---|
 | Maximum Privacy | Proton Mail / Tuta |
